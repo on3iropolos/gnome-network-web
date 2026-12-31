@@ -6,7 +6,7 @@ The theme is an editorial technical field manual. It borrows structure from Open
 
 - **Structure**: numbered bands (`01 Engagements`, `02 Recent writing`, `03 Contact`), hairline rules, dotted leaders, figure captions, and a colophon footer.
 - **Typography**: one system monospace stack, uppercase micro-labels, large tight headlines. No bitmap or web fonts.
-- **Palette**: warm near-black and paper cream, with one rust accent, moss, and lantern amber. Light, dark, and auto modes via CSS custom properties.
+- **Palette**: Tokyo Night for dark mode and Tokyo Night Day for light mode, with blue and purple accents, plus green and amber highlights. Light, dark, and auto modes via CSS custom properties.
 - **Texture**: subtle dithered grain overlay, dithered ground strip under the hero sprite, hard edges, and 3px offset hover shadows.
 - **Pixel art**: 16-bit gnome sprite and icons between punctuated and mascot-led. Hero sprite (32x32 at 6x desktop, 4x mobile), 16x16 icons, favicon, footer sprite, and 404 scene. Animation is a three-frame lantern flicker in a CSS `steps()` sprite sheet.
 
