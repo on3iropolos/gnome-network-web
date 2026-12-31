@@ -8,7 +8,7 @@ The theme is an editorial technical field manual. It borrows structure from Open
 - **Typography**: one system monospace stack, uppercase micro-labels, large tight headlines. No bitmap or web fonts.
 - **Palette**: Tokyo Night for dark mode and Tokyo Night Day for light mode, with blue and purple accents, plus green and amber highlights. Light, dark, and auto modes via CSS custom properties.
 - **Texture**: subtle dithered grain overlay, dithered ground strip under the hero sprite, hard edges, and 3px offset hover shadows.
-- **Pixel art**: 16-bit cyberpunk/nature imagery in the Tokyo Night palette. Hero scene combines a dithered night/day sky, moon and stars, distant neon city, mountains, pine forest, and lantern glow with an animated 32x32 gnome sprite; 16x16 icons, favicon, footer horizon strip, footer sprite, and 404 scene. Animation is a three-frame lantern flicker in a CSS `steps()` sprite sheet.
+- **Pixel art**: 16-bit cyberpunk/nature imagery in the Tokyo Night palette. Hero scene combines a dithered night/day sky, moon and stars, distant neon city, mountains, pine forest, and lantern glow with an animated 32x32 gnome sprite; 16x16 icons, favicon, footer horizon strip, footer sprite, and 404 scene. Animation is a three-frame lantern flicker in a CSS `steps()` sprite sheet. An animated pixel-art under-construction GIF sits at the top of every page, with a static frame when reduced motion is requested.
 
 ## Theme Repository
 
