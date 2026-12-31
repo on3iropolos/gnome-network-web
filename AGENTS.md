@@ -2,16 +2,16 @@
 
 ## Project
 
-Personal website of Adelore Lessard — AWS Cloud Architect & Technical Leader.
+Personal website of Adelore Lessard — Forward Architect for cloud, platform, and agentic delivery. Blog, resume, and consulting front page.
 
-- **Repository**: github.com/anomalyco/gnome-network-web
+- **Repository**: github.com/on3iropolos/gnome-network-web
 - **Live URL**: https://gnome.network
 - **License**: MIT
 
 ## Tech Stack
 
 - **Static Site Generator**: Hugo (Standard Edition)
-- **Theme**: shell — terminal-inspired design
+- **Theme**: [hugo-theme-gnome](https://github.com/on3iropolos/hugo-theme-gnome) — editorial field manual with 16-bit pixel gnome mascot (git submodule at `themes/gnome`)
 - **Hosting**: GitHub Pages
 - **Container**: klakegg/hugo:busybox
 
@@ -19,7 +19,9 @@ Personal website of Adelore Lessard — AWS Cloud Architect & Technical Leader.
 
 | File | Purpose |
 |------|----------|
-| `config.yaml` | Hugo configuration |
+| `config.yaml` | Hugo configuration, menus, site params |
+| `content/` | Home, engagements, resume, writing, about |
+| `themes/gnome` | Theme submodule |
 | `Dockerfile` | Local dev container |
 | `.github/workflows/hugo.yaml` | CI/CD pipeline |
 
@@ -72,9 +74,10 @@ CMD ["server", "-D", "--bind", "0.0.0.0"]
 
 ### Code Style
 
-- **HTML/CSS**: Follow theme conventions (minimal, terminal-inspired)
-- **Markdown**: GitHub Flavored Markdown
-- **No custom assets** — theme provides all stylesheets
+- **HTML/CSS**: Owned by the theme; keep site layouts empty unless a page genuinely needs an override
+- **Markdown**: GitHub Flavored Markdown; use `summary` and `fit` front matter on engagement pages
+- **No custom assets** — theme provides stylesheets and pixel-art sprites
+- **Theme params** — site copy and links live in `config.yaml` and `content/`, not in templates
 
 ### Decision Principles
 

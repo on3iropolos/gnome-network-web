@@ -1,0 +1,39 @@
+# Design
+
+## Visual Direction
+
+The theme is an editorial technical field manual. It borrows structure from OpenSpec's man-page layout, typography and restraint from OpenCode, and warm ink texture from Blood.
+
+- **Structure**: numbered bands (`01 Engagements`, `02 Recent writing`, `03 Contact`), hairline rules, dotted leaders, figure captions, and a colophon footer.
+- **Typography**: one system monospace stack, uppercase micro-labels, large tight headlines. No bitmap or web fonts.
+- **Palette**: warm near-black and paper cream, with one rust accent, moss, and lantern amber. Light, dark, and auto modes via CSS custom properties.
+- **Texture**: subtle dithered grain overlay, dithered ground strip under the hero sprite, hard edges, and 3px offset hover shadows.
+- **Pixel art**: 16-bit gnome sprite and icons between punctuated and mascot-led. Hero sprite (32x32 at 6x desktop, 4x mobile), 16x16 icons, favicon, footer sprite, and 404 scene. Animation is a three-frame lantern flicker in a CSS `steps()` sprite sheet.
+
+## Theme Repository
+
+Create `github.com/on3iropolos/hugo-theme-gnome` as a standalone theme repository with plain CSS, one small theme-toggle script, original SVG pixel sprites, and standard Hugo templates. The site consumes it as a git submodule at `themes/gnome` with an HTTPS URL so CI can fetch it.
+
+Theme layouts read site content and params rather than hardcoding personal copy: menu links, email, social links, role, and engagement icons all come from site configuration or content front matter.
+
+## Information Architecture
+
+- `/` — hero with gnome figure, three engagement cards, recent writing, contact prompt.
+- `/engagements/` — list of three engagements and contact prompt.
+- `/engagements/cloud-architecture/`, `/engagements/agentic-development/`, `/engagements/devops-platform/` — short detail pages.
+- `/resume/` — existing resume content with PDF download.
+- `/posts/` — paginated writing list; posts remain at `/posts/:year/:slug/`.
+- `/about/` — existing personal interests content moved from the home page.
+
+## Content Rules
+
+- No invented clients, outcomes, or pricing.
+- Proof points come from existing resume experience, kept generic enough not to identify an employer.
+- Email is the resume address already published on the site.
+
+## Validation and Risks
+
+- Build with Hugo Standard 0.160.1, matching CI, and verify generated HTML for home, engagements, resume, writing, about, and 404.
+- Check theme toggle behavior, active navigation, responsive layout, and reduced-motion handling in CSS/JS.
+- Main risk is pixel-art crispness at fractional scales; avoided by integer sprite scaling and `image-rendering: pixelated`.
+- Existing URLs are preserved; the only breaking change is replacing the theme submodule.

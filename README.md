@@ -1,6 +1,6 @@
 # Gnome Network
 
-Personal website of Adelore Lessard — AWS Cloud Architect & Technical Leader.
+Personal website of Adelore Lessard — Forward Architect for cloud, platform, and agentic delivery. A consulting front page, resume, and blog.
 
 ## Quick Start
 
@@ -30,7 +30,7 @@ Open http://localhost:1313 to view the site. Changes will reload automatically.
 ## Tech Stack
 
 - [Hugo](https://gohugo.io/) (Standard)
-- shell theme — terminal-inspired design
+- [hugo-theme-gnome](https://github.com/on3iropolos/hugo-theme-gnome) — editorial field-manual theme with 16-bit pixel gnome mascot
 - [GitHub Pages](https://pages.github.com/) for hosting
 
 ## Development
@@ -46,7 +46,7 @@ docker run -it --rm -p 1313:1313 -v "$(pwd):/src" klakegg/hugo:busybox sh
 
 Automatic. On push to `main`, GitHub Actions builds the site and deploys to GitHub Pages.
 
-- **Repository**: github.com/anomalyco/gnome-network-web
+- **Repository**: github.com/on3iropolos/gnome-network-web
 - **Live site**: https://gnome.network
 - **DNS**: Managed via CNAME records
 
