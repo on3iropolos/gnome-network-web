@@ -18,12 +18,11 @@ Theme layouts read site content and params rather than hardcoding personal copy:
 
 ## Information Architecture
 
-- `/` — hero with gnome figure, three engagement cards, recent writing, contact prompt.
-- `/engagements/` — list of three engagements and contact prompt.
-- `/engagements/cloud-architecture/`, `/engagements/agentic-development/`, `/engagements/devops-platform/` — short detail pages.
-- `/resume/` — existing resume content with PDF download.
+- `/` — hero with gnome figure, three engagement cards linking to anchors, recent writing, and contact prompt.
+- `/engagements/` — one page with all three engagement sections inline (anchored as `#cloud-architecture`, `#agentic-development`, `#devops-platform`) and the contact prompt.
+- `/resume/` — existing resume content, PDF download, and the personal interests section merged from the former home page content.
 - `/posts/` — paginated writing list; posts remain at `/posts/:year/:slug/`.
-- `/about/` — existing personal interests content moved from the home page.
+- Navigation has three items: engagements, resume, and writing. Engagement child content files are headless page sources (`build.render: never`) so no extra HTML pages are generated.
 
 ## Content Rules
 

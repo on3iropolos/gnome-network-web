@@ -17,16 +17,16 @@ The home page SHALL show the site owner's role, a headline, a short value statem
 - **WHEN** a visitor activates the "Start a conversation" link
 - **THEN** it opens a `mailto` draft to the configured email address with an engagement inquiry subject.
 
-### Requirement: Engagement pages describe each offer
-The site SHALL provide an engagements index at `/engagements/` listing each engagement with its pixel icon, summary, good-fit line, and a link to a detail page whose content explains what the engagement looks like.
+### Requirement: Engagements are presented on one page
+The site SHALL present all engagement content on a single `/engagements/` page, with each engagement shown inline with its pixel icon, summary, good-fit line, and details, and with anchors the home page cards link to.
 
-#### Scenario: Visitor browses engagements
+#### Scenario: Visitor opens the engagements page
 - **WHEN** a visitor requests `/engagements/`
-- **THEN** all three engagement pages are listed in configured order with icon, summary, and good-fit text.
+- **THEN** all three engagements (Cloud architecture, Agentic development, DevOps and platform) appear in configured order with icon, summary, good-fit text, and detail content on that page.
 
-#### Scenario: Visitor opens an engagement detail
-- **WHEN** a visitor follows an engagement link
-- **THEN** the detail page shows the engagement title, what it looks like, and the grounding experience.
+#### Scenario: Visitor follows an engagement card from home
+- **WHEN** a visitor activates an engagement card on the home page
+- **THEN** the browser opens `/engagements/` at the matching engagement anchor.
 
 ### Requirement: Contact call to action is direct email
 The site SHALL display the configured email address as a link to start an inquiry, with a short prompt telling visitors what to include (goal, timeline, and what they have tried).
@@ -36,11 +36,11 @@ The site SHALL display the configured email address as a link to start an inquir
 - **THEN** the configured email address is visible as a `mailto` link and the contact prompt is shown alongside the main call to action.
 
 ### Requirement: Content pages remain available
-The site SHALL render Resume at `/resume/` with the PDF download, Writing at `/posts/` and post URLs at `/posts/:year/:slug/`, and About at `/about/` with the existing personal interests content.
+The site SHALL render Resume at `/resume/` with the PDF download and the personal interests content, and Writing at `/posts/` and post URLs at `/posts/:year/:slug/`, keeping navigation to three items.
 
-#### Scenario: Visitor opens existing pages
-- **WHEN** a visitor requests `/resume/`, `/posts/`, `/posts/2026/hugo-decided/`, or `/about/`
-- **THEN** each page returns successfully with its title, content, and prose styling.
+#### Scenario: Visitor opens content pages
+- **WHEN** a visitor requests `/resume/`, `/posts/`, or `/posts/2026/hugo-decided/`
+- **THEN** each page returns successfully with its title, content, and prose styling, and main navigation lists only engagements, resume, and writing.
 
 ### Requirement: Theme switching and accessible motion
 The site SHALL support light, dark, and auto color themes with a visible toggle that persists the visitor's choice, and SHALL stop the pixel-art hero animation when reduced motion is requested.

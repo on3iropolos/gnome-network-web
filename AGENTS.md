@@ -20,7 +20,7 @@ Personal website of Adelore Lessard — Forward Architect for cloud, platform, a
 | File | Purpose |
 |------|----------|
 | `config.yaml` | Hugo configuration, menus, site params |
-| `content/` | Home, engagements, resume, writing, about |
+| `content/` | Home, engagements (single page), resume, writing |
 | `themes/gnome` | Theme submodule |
 | `Dockerfile` | Local dev container |
 | `.github/workflows/hugo.yaml` | CI/CD pipeline |
