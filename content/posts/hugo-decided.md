@@ -4,10 +4,6 @@ date: 2026-04-16
 summary: "Sub-second builds, Markdown content, Git-based workflow. Static sites for engineers who think in infrastructure."
 ---
 
-# Hugo Decided
-
-*2026-04-16*
-
 ## The Problem
 
 Next.js requires npm and a build pipeline that takes minutes. Jekyll requires Ruby and Gemfile management. These are fine for their use cases. They are not fine for a simple site where content changes twice a year.

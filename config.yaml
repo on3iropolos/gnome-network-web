@@ -1,7 +1,7 @@
 baseURL: 'https://gnome.network/'
 languageCode: en-us
 title: Gnome Network
-theme: tty
+theme: gnome
 
 pagination:
   pagerSize: 5
@@ -13,22 +13,27 @@ permalinks:
 sitemap:
   filename: sitemap.xml
 
+disableKinds:
+  - taxonomy
+  - term
+
 menus:
   main:
-    - name: about
-      url: /
+    - name: engagements
+      url: /engagements/
+      weight: 10
     - name: resume
       url: /resume/
-    - name: posts
+      weight: 20
+    - name: writing
       url: /posts/
+      weight: 30
 
 params:
-  description: AWS Cloud Architect & Technical Leader
+  description: Adelore Lessard — Forward Architect for cloud, platform, and agentic delivery.
+  tagline: Forward Architect
   author: Adelore Lessard
-  tty:
-    username: user
-    hostname: gnome.network
-    path: ~
-    showTerminalHeader: false
-    showLatestPosts: false
-    showPostsList: true
+  role: Adelore Lessard · Forward Architect
+  email: adelore.lessard@gmail.com
+  github: https://github.com/on3iropolos
+  linkedin: https://www.linkedin.com/in/adelorelessard/
