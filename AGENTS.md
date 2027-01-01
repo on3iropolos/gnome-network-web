@@ -11,7 +11,7 @@ Personal website of Adelore Lessard — Forward Architect for cloud, platform, a
 ## Tech Stack
 
 - **Static Site Generator**: Hugo (Standard Edition)
-- **Theme**: [hugo-theme-gnome](https://github.com/on3iropolos/hugo-theme-gnome) — editorial field manual with 16-bit pixel gnome mascot (git submodule at `themes/gnome`)
+- **Theme**: [hugo-theme-gnome](https://github.com/on3iropolos/hugo-theme-gnome) — space gnome network theme with 16-bit pixel art (git submodule at `themes/gnome`)
 - **Hosting**: GitHub Pages
 - **Container**: klakegg/hugo:busybox
 

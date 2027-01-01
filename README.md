@@ -30,7 +30,7 @@ Open http://localhost:1313 to view the site. Changes will reload automatically.
 ## Tech Stack
 
 - [Hugo](https://gohugo.io/) (Standard)
-- [hugo-theme-gnome](https://github.com/on3iropolos/hugo-theme-gnome) — editorial field-manual theme with 16-bit pixel gnome mascot
+- [hugo-theme-gnome](https://github.com/on3iropolos/hugo-theme-gnome) — space gnome network theme with 16-bit pixel art and bottom-aligned space backdrop
 - [GitHub Pages](https://pages.github.com/) for hosting
 
 ## Development

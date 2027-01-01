@@ -2,13 +2,14 @@
 
 ## Visual Direction
 
-The theme is an editorial technical field manual. It borrows structure from OpenSpec's man-page layout, typography and restraint from OpenCode, and warm ink texture from Blood.
+The theme is a space gnome network interface: a fixed pixel-art space backdrop with a centered, readable content column, using the Tokyo Night palette for dark mode and Tokyo Night Day for light mode.
 
-- **Structure**: open editorial flow with generous whitespace and alternating section alignment instead of card grids, rails, borders, or boxed panels. The home page uses a full-bleed pixel-art landscape behind the hero and open engagement, writing, and contact sections; subpages use the same landscape as a full-bleed header with negative space for the title. Small pixel sprites sit beside headings, and the footer ends with a pixel horizon strip. Prose links use a Blood-inspired stamp background, and contact switches between `email` and `agent` tabs with a copyable prompt.
-- **Typography**: an all-OpenMono system: self-hosted OpenMono Kinky for body copy and UI labels, OpenMono Condensed for headlines, buttons, and brand text, and Open Mono for code. Fonts are SIL Open Font License with metric-matched local fallbacks. Headings and controls use natural sentence case; all-caps is not used for hierarchy.
-- **Palette**: Tokyo Night for dark mode and Tokyo Night Day for light mode, with blue and purple accents, plus green and amber highlights. Light, dark, and auto modes via CSS custom properties.
-- **Texture**: subtle dithered grain overlay, dithered ground strip under the hero sprite, hard edges, and 3px offset hover shadows.
-- **Pixel art**: high-fidelity 16-bit cyberpunk/nature imagery in the Tokyo Night palette. A 320x200 full-bleed background landscape leaves open sky and calm water negative space on the left while cliffs, waterfalls, pines, and foreground details frame the right and bottom; an animated 48x48 gnome sprite stands in the hero. 32x32 detailed engagement icons, a 128x16 footer horizon strip, footer mark, and 404 scene complete the set. Animation is a three-frame lantern flicker in a CSS `steps()` sprite sheet. An animated pixel-art under-construction GIF sits at the top of every page, with a static frame when reduced motion is requested.
+- **Backdrop:** A fixed nebula frame (`space-nebula.svg` / `space-nebula-day.svg`) wraps swirling teal, purple, magenta, and amber ribbons around a quiet center with dithered shading and stars. A bottom-aligned mission scene (`space-bottom.svg` / `space-bottom-day.svg`) anchors the viewport with a lunar mound, mission console and space gnome operator in the center, and network constellations of ringed planets, satellites, towers, glowing nodes, and cables on both sides. A feathered translucent column veil keeps long-form content readable without hard panels.
+- **Layout:** Single centered content column (`44rem` max width). Headers are centered; prose and lists are left-aligned inside the column. No card grids, rails, borders, or boxed panels; sections flow openly with generous whitespace.
+- **Typography:** All-OpenMono system: self-hosted OpenMono Kinky for body and UI, OpenMono Condensed for headings/buttons/brand, and Open Mono for code. Fonts are SIL Open Font License with metric-matched local fallbacks. Text uses natural sentence case and never uppercase transforms.
+- **Palette:** Tokyo Night and Tokyo Night Day with blue, cyan, purple, pink, amber, and green accents; hard pixel edges and ordered dithering across all imagery.
+- **Imagery:** Original 16-bit pixel art throughout: space nebula backdrop, bottom mission console/gnome/network scene, 32x32 detailed engagement sprites, space gnome mark/favicon/footer/404 sprites, and an animated under-construction banner (static under reduced motion).
+- **Interaction:** Prose links use a Blood-inspired stamp background; contact switches between `email` and `agent` tabs with a copyable prompt; small movement on hover only, disabled under reduced motion.
 
 ## Theme Repository
 
